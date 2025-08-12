@@ -1,0 +1,35 @@
+# === Pesado de modelos / YOLO ===
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.engine
+*.bin
+*.safetensors
+
+# Salidas de entrenamiento/ejecución
+runs/
+outputs/
+checkpoints/
+weights/
+datasets/
+data/
+*.cache
+
+# Imágenes pesadas (mantén solo muestras si quieres)
+imagenes_subidas/*
+!imagenes_subidas/.gitkeep
+
+# Entornos / editor
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.idea/
+
+# Variables locales
+.env
+.env.*
